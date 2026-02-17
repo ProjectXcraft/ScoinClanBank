@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "scoin",
+  "version": "${version}",
+  "name": "Scoin",
+  "description": "S coin currency + 2-clan bank and season winner.",
+  "authors": [
+    "SwordCraft"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/scoin/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "fr.swordcraft.scoin.ScoinMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "1.20.1"
+  }
+}
